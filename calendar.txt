@@ -9886,6 +9886,7 @@ all tuesdays in year 14:00-15:30 fitness@gruett # Ab 11.11.2025 bis und mit 31.0
 2027-01-02 11:00 stilleretreat end
 
 2027-03-05 saig begin # hagara feinbier
+2027-03-05 15:00 ochsen checkin
 2027-03-06 saig
 2027-03-07 saig
 
