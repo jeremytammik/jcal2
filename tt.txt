@@ -5810,3 +5810,12 @@ http://auskunft.kvb-koeln.de
 
 2026-12-04 bonn-bsl  
   Bonn Hbf - Basel Bad Bf, Fr. 4. Dez. 2026 19:14 – 23:36
+  18:36 Rodenkirchen Michaelshoven 30min STR 16 nach Bonn-Bad Godesberg Stadthalle
+  19:06 Hauptbahnhof, Bonn
+  19:14 Bonn Hbf Gleis 3 2h 7min IC 2440 nach Stuttgart Hbf
+  21:21 Mannheim Hbf
+  21:37 Mannheim Hbf Gleis 4 1h 59min ICE 379 nach Basel SBB
+  23:36 Basel Bad Bf
+
+
+
