@@ -5810,12 +5810,20 @@ http://auskunft.kvb-koeln.de
 
 2026-12-04 bonn-bsl  
   Bonn Hbf - Basel Bad Bf, Fr. 4. Dez. 2026 19:14 – 23:36
+  # Plan A
   18:36 Rodenkirchen Michaelshoven 30min STR 16 nach Bonn-Bad Godesberg Stadthalle
   19:06 Hauptbahnhof, Bonn
   19:14 Bonn Hbf Gleis 3 2h 7min IC 2440 nach Stuttgart Hbf
   21:21 Mannheim Hbf
   21:37 Mannheim Hbf Gleis 4 1h 59min ICE 379 nach Basel SBB
   23:36 Basel Bad Bf
-
+  # Plan B
+  19:32 (19:54) – 23:01 3h 29min 2 Umstiege Von: Siegburg/Bonn ICE 129 ICE 1015 ECE 9 Nach: Basel Bad Bf
+  19:32 (19:54) Siegburg/Bonn Gleis 6 35min ICE 129 nach Frankfurt(Main)Hbf 20:13 (20:29) Frankfurt(M) Flughafen Fernbf Gleis Fern 4
+  20:22 Frankfurt(M) Flughafen Fernbf Gleis Fern 5 31min ICE 1015 nach München Hbf 20:53 Mannheim Hbf
+  21:00 (21:06) Mannheim Hbf Gleis 4 1h 55min ECE 9 nach Basel SBB 23:01 Basel Bad Bf Gl. 3
+  # Plan C
+  20:51 Frankfurt(M) Flughafen Fernbf Gleis Fern 5 34min ICE 615 nach München Hbf 21:25 Mannheim Hbf Gleis 5 20min
+  21:45 Mannheim Hbf Gleis 4 1h 54min ICE 379 nach Basel SBB 23:36 (23:39) Basel Bad Bf Gl. 3
 
 
