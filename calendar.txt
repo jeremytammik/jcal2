@@ -9890,6 +9890,10 @@ all tuesdays in year 14:00-15:30 fitness@gruett # Ab 11.11.2025 bis und mit 31.0
 
 2026-12-15 18:00 alpin_verpack@dav
 
+2026-12-16 read meters # claudiane departure
+
+2026-12-20 maerchennacht@wiechs
+
 2026-12-30 16:00 <a href="/home/jeremy/w/tmp/2026-12-31_stilleretreat.txt">stilleretreat</a> begin
 2027-01-02 11:00 stilleretreat end
 
