@@ -9848,9 +9848,9 @@ all tuesdays in year 14:00-15:30 fitness@gruett # Ab 11.11.2025 bis und mit 31.0
 
 2026-11-18 19:00-21:00 <a href="https://eeb-sued-west.de/veranstaltungen/familie-beziehung-und-kommunikation/detail/termin/id/985600-den-beziehungsgarten-pflegen/?vt=1&cb-id=117149">beziehungsgarten</a>
 
-2026-11-20 tel@tramelan
-2026-11-21 tel@tramelan
-2026-11-22 tel@tramelan
+2026-11-20 telpaare@tramelan
+2026-11-21 telpaare@tramelan
+2026-11-22 telpaare@tramelan
 
 2026-11-25 11:30-15:30 rene + tobias
 2026-11-26 18:00 pvselbst@kaltenbach
@@ -9892,6 +9892,7 @@ all tuesdays in year 14:00-15:30 fitness@gruett # Ab 11.11.2025 bis und mit 31.0
 2026-12-15 18:00 alpin_verpack@dav
 
 2026-12-16 read meters # claudiane departure
+2026-12-17 13:00-13:25 <a href="https://teams.microsoft.com/meet/330324242069308?p=2QkjQxijFny5UOVlmT">karen@teams</a> # bishopsewell
 
 2026-12-20 maerchennacht@wiechs
 
@@ -9921,6 +9922,10 @@ all tuesdays in year 14:00-15:30 fitness@gruett # Ab 11.11.2025 bis und mit 31.0
 2027-11-19 telpaare@kientalerhof
 2027-11-20 telpaare@kientalerhof
 2027-11-21 telpaare@kientalerhof
+
+2028-03-24 telpaare@tramelan
+2028-03-25 telpaare@tramelan
+2028-03-26 telpaare@tramelan
 
 #
 # regular events in the evening
